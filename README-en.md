@@ -25,7 +25,7 @@ Using it as the basis for an external commercial product or service requires you
 Requirements:
 
 - Node.js >= 20.19
-- Go >= 1.24
+- Go >= 1.26.10
 
 ### Backend
 

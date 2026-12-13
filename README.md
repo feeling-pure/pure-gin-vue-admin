@@ -25,7 +25,7 @@ pure-gin-vue-admin 跟踪 [gin-vue-admin](https://github.com/flipped-aurora/gin-
 环境要求：
 
 - Node.js >= 20.19
-- Go >= 1.24
+- Go >= 1.26.10
 
 ### 后端
 
